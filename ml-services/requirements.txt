@@ -1,0 +1,13 @@
+torch
+torchvision
+deepforest
+opencv-python
+rasterio
+fastapi
+uvicorn
+numpy
+pandas
+matplotlib
+scikit-learn
+scipy
+mlflow

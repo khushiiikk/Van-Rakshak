@@ -1,0 +1,9 @@
+Django
+djangorestframework
+django-filter
+psycopg2-binary
+django-leaflet
+django-geojson
+firebase-admin
+python-dotenv
+django-cors-headers
